@@ -335,27 +335,3 @@ module.exports = {
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Aceternity UI** for beautiful interactive components
-- **Shadcn/ui** for the foundational component system
-- **Clerk** for seamless authentication
-- **Neon** for serverless PostgreSQL
-- **Framer Motion** for smooth animations
-
-## 📞 Support
-
-For support and questions:
-- 📧 Email: support@AARAGYA.com
-- 💬 Discord: [Join our community](https://discord.gg/AARAGYA)
-- 📚 Documentation: [docs.AARAGYA.com](https://docs.AARAGYA.com)
-
----
-
-**Made with ❤️ for the future of healthcare**
-
-![Footer](./public/logo.png)ll Stack Doctors Appointment Platform with Next JS, Neon, Tailwind, Vonage, Shadcn UI Tutorial 🔥🔥
-## https://www.youtube.com/watch?v=ID1PRFF1dlw
-
-<img width="1470" alt="Screenshot 2025-05-27 at 1 18 06 PM" src="https://github.com/user-attachments/assets/a0d3d443-f5e1-433a-85a7-a76a3866858d" />
